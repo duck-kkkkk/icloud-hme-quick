@@ -1,0 +1,17 @@
+{
+  "name": "icloud-hme-quick",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "极简 iCloud 隐私邮箱助手（优先中国大陆区）：点击邮箱框一键随机复用或新建隐私邮箱。",
+  "scripts": {
+    "icons": "node scripts/generate-icons.mjs",
+    "check": "node scripts/check.mjs",
+    "package": "node scripts/package.mjs",
+    "test": "node --test tests/core.test.js tests/service.test.js",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.2"
+  }
+}
